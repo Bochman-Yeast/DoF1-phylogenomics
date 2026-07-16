@@ -1,0 +1,7 @@
+strain	biosample_accession	sra_run_accession(s)	ecological_group	ecological_origin_detail	source
+# TODO: populate from Vicente, Friedrich, Schacherer, Freel, Marquina & Santos 2025
+# (Mol Ecol, doi 10.1111/mec.17667; bioRxiv 2024.05.31.596785), Table S1.
+# 145 strains total across six ecological groups. Reads under BioProject
+# PRJNA1111406 / ENA PRJEB29656. One row per strain. Fill ecological_group with
+# the paper's own group labels/names verbatim (do not paraphrase or renumber),
+# so downstream group-assignment calls can cite the paper directly.
