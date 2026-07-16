@@ -1,0 +1,5 @@
+strain	role	species	ncbi_accession	accession_status	notes
+CBS 6340	reference	Lachancea thermotolerans	TODO_VERIFY	UNVERIFIED — recalled candidate, not a live lookup; run `datasets summary genome accession <ACC>` and correct	Annotated reference used by the Vicente et al. 2025 population panel; resolve current assembly accession before use
+YH26	query	Lachancea thermotolerans	n/a (novel isolate)	n/a	Tulip poplar bark, New River Gorge, WV; reuse existing species-ID assembly, do not regenerate
+YH72	query	Lachancea thermotolerans	n/a (novel isolate)	n/a	Ash bark, New Kensington, PA; reuse existing species-ID assembly, do not regenerate
+YH140 (Lt bin)	query	Lachancea thermotolerans	n/a (metagenomic bin)	n/a	~10.6 Mb / 15-contig bin from YH140 mixed-culture (co-culture w/ T. delbrueckii), shagbark hickory bark, Bloomington, IN; treat as lower-confidence than clonal assemblies

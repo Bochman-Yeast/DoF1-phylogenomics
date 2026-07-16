@@ -1,0 +1,28 @@
+# Dedicated env for the Lachancea placement analysis (new tools beyond yeast-id).
+# TODO: if yeast-id already has skani/minimap2/clair3/iqtree/fasttree at compatible
+# versions, skip this and just record `conda list -n yeast-id` versions instead —
+# don't duplicate an env unnecessarily.
+#
+# Build with: conda env create -f lachancea-placement.yml
+# Record actual resolved versions after creation with:
+#   conda list -n lachancea-placement > lachancea-placement.resolved.txt
+name: lachancea-placement
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - python=3.11
+  - ncbi-datasets-cli=16.*
+  - skani=0.2.*
+  - minimap2=2.28
+  - samtools=1.20
+  - bcftools=1.20
+  - mosdepth=0.3.*
+  - clair3=1.0.*          # TODO: confirm ONT sup model bundle/path matches the
+                           # one used for the upstream YH26/YH72 species-ID pipeline
+  - fasttree=2.1.*
+  - iqtree=2.3.*
+  - seqkit=2.*
+  - biopython
+  - pandas
+  - numpy<2.0              # matches the numpy pin used for BUSCO in the DoF1 pipeline
